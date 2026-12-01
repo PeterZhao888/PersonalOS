@@ -1,0 +1,9 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main",
+  "description": "Main local window. Typed asset, backup and explicit Windows file dialog commands.",
+  "windows": ["main"],
+  "permissions": ["allow-workspace-summary", "allow-market-snapshot", "allow-market-refresh", "allow-market-history",
+    "allow-market-preferences", "allow-market-set-key", "allow-market-clear", "allow-personal-read",
+    "allow-personal-write", "allow-set-display-scale", "allow-asset-read", "allow-asset-write", "allow-asset-backup", "allow-save-asset-file", "allow-choose-note-attachment", "allow-open-project-target"]
+}

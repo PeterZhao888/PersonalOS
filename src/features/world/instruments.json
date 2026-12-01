@@ -1,0 +1,11 @@
+[
+  {"id":"gold","symbol":"XAU/USD","name":"现货黄金","category":"贵金属","currency":"USD","unit":"美元 / 金衡盎司","basis":"Gold API 综合现货参考价，时间为数据商上游抓取时间。","source":"Gold API · XAU","change":"较上一可用 UTC 日均价","decimals":2},
+  {"id":"silver","symbol":"XAG/USD","name":"现货白银","category":"贵金属","currency":"USD","unit":"美元 / 金衡盎司","basis":"Gold API 综合现货参考价，时间为数据商上游抓取时间。","source":"Gold API · XAG","change":"较上一可用 UTC 日均价","decimals":3},
+  {"id":"dxy","symbol":"DXY","name":"美元指数","category":"外汇","currency":null,"unit":"指数点","basis":"ICE 六种货币美元指数。该数据源尚未获得可用的免费接入许可。","source":"ICE Data Indices · DXY","change":"较前收盘","decimals":2},
+  {"id":"usdcny","symbol":"USD/CNY","name":"美元兑人民币","category":"外汇","currency":"CNY","unit":"人民币 / 美元","basis":"美联储 H.10 纽约午间电汇买入参考价，采用 CNY 序列，通常按周发布。","source":"Federal Reserve Board via FRED · DEXCHUS","change":"较前次观测","decimals":4},
+  {"id":"sp500","symbol":"S&P 500","name":"标普 500 指数","category":"股指","currency":null,"unit":"指数点","basis":"S&P Dow Jones Indices LLC 发布的指数日收盘价。","source":"S&P Dow Jones Indices LLC via FRED · SP500","copyright":"© 2016 S&P Dow Jones Indices LLC","change":"较前收盘","decimals":2},
+  {"id":"nasdaq","symbol":"NASDAQ Composite","name":"纳斯达克综合指数","category":"股指","currency":null,"unit":"指数点","basis":"纳斯达克综合指数日收盘价。","source":"Nasdaq, Inc. via FRED · NASDAQCOM","copyright":"© 2016 NASDAQ OMX Group, Inc.","change":"较前收盘","decimals":2},
+  {"id":"vix","symbol":"VIX","name":"标普 500 波动率指数","category":"股指","currency":null,"unit":"指数点","basis":"Cboe 波动率指数日收盘价，反映标普 500 期权隐含波动率。","source":"Cboe via FRED · VIXCLS","copyright":"© 2016 Chicago Board Options Exchange, Inc.","change":"较前收盘","decimals":2},
+  {"id":"bitcoin","symbol":"BTC/USD","name":"比特币","category":"加密货币","currency":"USD","unit":"美元 / BTC","basis":"Coinbase Exchange BTC-USD 现货最近成交价。","source":"Coinbase Exchange · BTC-USD","change":"较上一 UTC 日收盘","decimals":2},
+  {"id":"wti","symbol":"WTI","name":"WTI 原油现货","category":"能源","currency":"USD","unit":"美元 / 桶","basis":"EIA 库欣 WTI 现货 FOB 日度观察值，通常滞后发布。","source":"U.S. EIA via FRED · DCOILWTICO","change":"较前次观测","decimals":2}
+]
